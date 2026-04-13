@@ -1,0 +1,80 @@
+[{
+  "_id": {
+    "$oid": "69d3721be56ffcc8bf41d65f"
+  },
+  "tourName": "The Great Maratha Trail",
+  "numGuests": 2,
+  "pricePerPerson": 55000,
+  "totalPrice": 110000,
+  "travelDate": "2026-04-08",
+  "customerName": "Prathamesh Ranaware",
+  "email": "ranawarep05@gmail.com",
+  "phone": "7276037551",
+  "createdAt": {
+    "$date": "2026-04-06T08:43:07.728Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d3c6f641cf19536d0fd9fc"
+  },
+  "tourName": "Munnar Cochin",
+  "numGuests": 2,
+  "pricePerPerson": 25000,
+  "totalPrice": 50000,
+  "travelDate": "2026-04-07",
+  "customerName": "Prathamesh Ranaware",
+  "email": "ranawarep05@gmail.com",
+  "phone": "9899457823",
+  "createdAt": {
+    "$date": "2026-04-06T14:45:10.845Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d5f9daa427770bbe6c472a"
+  },
+  "tourName": "Leh Ladakh",
+  "numGuests": 2,
+  "pricePerPerson": 85000,
+  "totalPrice": 170000,
+  "travelDate": "2026-04-10",
+  "customerName": "Aditya Indalkar",
+  "email": "adityaindalkar70@gmail.com",
+  "phone": "7410012771",
+  "createdAt": {
+    "$date": "2026-04-08T06:46:50.513Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d8aa47508f332d8c649e85"
+  },
+  "tourName": "Munnar Cochin",
+  "numGuests": 2,
+  "pricePerPerson": 25000,
+  "totalPrice": 50000,
+  "travelDate": "2026-04-18",
+  "customerName": "Sujit Ajit Pawar",
+  "email": "sujitpawar07102004@gmail.com",
+  "phone": "9923579852",
+  "createdAt": {
+    "$date": "2026-04-10T07:44:07.928Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d8ab76508f332d8c649e87"
+  },
+  "tourName": "Munnar Cochin",
+  "numGuests": 2,
+  "pricePerPerson": 25000,
+  "totalPrice": 50000,
+  "travelDate": "2026-04-25",
+  "customerName": "Sujit Ajit Pawar",
+  "email": "sujitpawar07102004@gmail.com",
+  "phone": "9923579852",
+  "createdAt": {
+    "$date": "2026-04-10T07:49:10.731Z"
+  }
+}]

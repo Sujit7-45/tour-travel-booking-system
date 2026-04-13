@@ -1,0 +1,142 @@
+[
+  {
+    "slug": "shimla-manali",
+    "name": "Shimla Manali",
+    "destination": "himachal-pradesh",
+    "days": 6,
+    "price": 39000
+  },
+  {
+    "slug": "highlights-of-kerala",
+    "name": "Highlights of Kerala",
+    "destination": "kerala",
+    "days": 6,
+    "price": 39000
+  },
+  {
+    "slug": "highlights-of-rajasthan",
+    "name": "Highlights of Rajasthan",
+    "destination": "rajasthan",
+    "days": 6,
+    "price": 39000
+  },
+  {
+    "slug": "jaipur-udaipur",
+    "name": "Jaipur Udaipur",
+    "destination": "rajasthan",
+    "days": 5,
+    "price": 29000
+  },
+  {
+    "slug": "rajasthan-mewad",
+    "name": "Rajasthan Mewad",
+    "destination": "rajasthan",
+    "days": 8,
+    "price": 49000
+  },
+  {
+    "slug": "munnar-cochin",
+    "name": "Munnar Cochin",
+    "destination": "kerala",
+    "days": 4,
+    "price": 25000
+  },
+  {
+    "slug": "sikkim-darjeeling-gangtok",
+    "name": "Sikkim Darjeeling Gangtok",
+    "destination": "sikkim-darjeeling",
+    "days": 7,
+    "price": 69000
+  },
+  {
+    "slug": "best-of-andaman",
+    "name": "Best of Andaman",
+    "destination": "andaman-nicobar",
+    "days": 7,
+    "price": 79000
+  },
+  {
+    "slug": "varanasi-ayodhya-lucknow",
+    "name": "Varanasi Ayodhya Lucknow",
+    "destination": "uttar-pradesh",
+    "days": 8,
+    "price": 62000
+  },
+  {
+    "slug": "dwarka-somnath",
+    "name": "Dwarka Somnath",
+    "destination": "gujarat",
+    "days": 5,
+    "price": 29000
+  },
+  {
+    "slug": "highlights-of-gujarat",
+    "name": "Highlights of Gujarat",
+    "destination": "gujarat",
+    "days": 7,
+    "price": 39000
+  },
+  {
+    "slug": "nainital-mussoorie-haridwar",
+    "name": "Nainital Mussoorie Haridwar",
+    "destination": "nainital-mussoorie-corbett",
+    "days": 6,
+    "price": 39000
+  },
+  {
+    "slug": "highlights-of-andaman",
+    "name": "Highlights of Andaman",
+    "destination": "andaman-nicobar",
+    "days": 5,
+    "price": 49000
+  },
+  {
+    "slug": "sikkim-darjeeling-pelling",
+    "name": "Sikkim Darjeeling Pelling",
+    "destination": "sikkim-darjeeling",
+    "days": 9,
+    "price": 79000
+  },
+  {
+    "slug": "best-of-arunachal",
+    "name": "Best of Arunachal",
+    "destination": "north-east",
+    "days": 9,
+    "price": 89000
+  },
+  {
+    "slug": "goa-beaches",
+    "name": "Goa Beaches & Heritage",
+    "destination": "goa",
+    "days": 5,
+    "price": 35000
+  },
+  {
+    "slug": "leh-ladakh",
+    "name": "Leh Ladakh",
+    "destination": "leh-ladakh",
+    "days": 7,
+    "price": 85000
+  },
+  {
+    "slug": "kashmir-valley",
+    "name": "Kashmir Valley",
+    "destination": "jammu-kashmir",
+    "days": 6,
+    "price": 72000
+  },
+  {
+    "slug": "temples-of-tamil-nadu",
+    "name": "Temples of Tamil Nadu",
+    "destination": "tamil-nadu",
+    "days": 6,
+    "price": 45000
+  },
+  {
+    "slug": "great-maratha-trail",
+    "name": "The Great Maratha Trail",
+    "destination": "maharashtra",
+    "days": 8,
+    "price": 55000
+  }
+]

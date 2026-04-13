@@ -1,0 +1,801 @@
+[{
+  "_id": {
+    "$oid": "69d203814071d9673bae6727"
+  },
+  "user": "Suggest Goa trip under ₹10,000",
+  "bot": "No tours in our catalog at or under ₹10,000 for that region.\nClosest options:\n• Goa Beaches & Heritage — from ₹35,000 (5 days) — tour-detail.html?tour=goa-beaches\n\nFor shorter or customised trips within your budget, call 1800 313 5555."
+},
+{
+  "_id": {
+    "$oid": "69d2038e4071d9673bae6728"
+  },
+  "user": "What is your cancellation policy?",
+  "bot": "Cancellation policy:\n• Cancellations follow the terms printed on your booking confirmation.\n• Refunds are usually slab-based: charges increase closer to the departure date.\n• Some promotional fares may be non-refundable — check your invoice.\n• For your exact case, call 1800 313 5555 or email travel@world.com."
+},
+{
+  "_id": {
+    "$oid": "69d203954071d9673bae6729"
+  },
+  "user": "Book Manali package for 2 people",
+  "bot": "Booking help for Shimla Manali (2 guests):\n\n1. Log in or register (top-right).\n2. Open tour-detail.html?tour=shimla-manali\n3. Use “Book this tour”: set guests to 2, pick travel date, submit.\n4. Our team confirms by phone or email.\n\nFrom ₹39,000 per person. Toll-free: 1800 313 5555."
+},
+{
+  "_id": {
+    "$oid": "69d203a54071d9673bae672a"
+  },
+  "user": "Suggest Goa trip under ₹10,000",
+  "bot": "No tours in our catalog at or under ₹10,000 for that region.\nClosest options:\n• Goa Beaches & Heritage — from ₹35,000 (5 days) — tour-detail.html?tour=goa-beaches\n\nFor shorter or customised trips within your budget, call 1800 313 5555."
+},
+{
+  "_id": {
+    "$oid": "69d203bb4071d9673bae672b"
+  },
+  "user": "rajasthan",
+  "bot": "Tours in our catalog for that region:\n• Jaipur Udaipur — ₹29,000 — tour-detail.html?tour=jaipur-udaipur\n• Highlights of Rajasthan — ₹39,000 — tour-detail.html?tour=highlights-of-rajasthan\n• Rajasthan Mewad — ₹49,000 — tour-detail.html?tour=rajasthan-mewad"
+},
+{
+  "_id": {
+    "$oid": "69d203cb4071d9673bae672c"
+  },
+  "user": "tours under 50000",
+  "bot": "Packages under ₹50,000:\n• Munnar Cochin — ₹25,000 — tour-detail.html?tour=munnar-cochin\n• Jaipur Udaipur — ₹29,000 — tour-detail.html?tour=jaipur-udaipur\n• Dwarka Somnath — ₹29,000 — tour-detail.html?tour=dwarka-somnath\n• Goa Beaches & Heritage — ₹35,000 — tour-detail.html?tour=goa-beaches\n• Shimla Manali — ₹39,000 — tour-detail.html?tour=shimla-manali\n• Highlights of Kerala — ₹39,000 — tour-detail.html?tour=highlights-of-kerala\n• Highlights of Rajasthan — ₹39,000 — tour-detail.html?tour=highlights-of-rajasthan\n• Highlights of Gujarat — ₹39,000 — tour-detail.html?tour=highlights-of-gujarat\n• Nainital Mussoorie Haridwar — ₹39,000 — tour-detail.html?tour=nainital-mussoorie-haridwar\n• Temples of Tamil Nadu — ₹45,000 — tour-detail.html?tour=temples-of-tamil-nadu"
+},
+{
+  "_id": {
+    "$oid": "69d204a84071d9673bae672d"
+  },
+  "user": "trip under 50000",
+  "bot": "Packages under ₹50,000:\n• Munnar Cochin — ₹25,000 — tour-detail.html?tour=munnar-cochin\n• Jaipur Udaipur — ₹29,000 — tour-detail.html?tour=jaipur-udaipur\n• Dwarka Somnath — ₹29,000 — tour-detail.html?tour=dwarka-somnath\n• Goa Beaches & Heritage — ₹35,000 — tour-detail.html?tour=goa-beaches\n• Shimla Manali — ₹39,000 — tour-detail.html?tour=shimla-manali\n• Highlights of Kerala — ₹39,000 — tour-detail.html?tour=highlights-of-kerala\n• Highlights of Rajasthan — ₹39,000 — tour-detail.html?tour=highlights-of-rajasthan\n• Highlights of Gujarat — ₹39,000 — tour-detail.html?tour=highlights-of-gujarat\n• Nainital Mussoorie Haridwar — ₹39,000 — tour-detail.html?tour=nainital-mussoorie-haridwar\n• Temples of Tamil Nadu — ₹45,000 — tour-detail.html?tour=temples-of-tamil-nadu"
+},
+{
+  "_id": {
+    "$oid": "69d204c14071d9673bae672e"
+  },
+  "user": "trip package for family",
+  "bot": "I can help with:\n• Travel suggestions — e.g. “Suggest Goa trip under ₹10,000”\n• Booking help — e.g. “Book Manali package for 2 people”\n• FAQs — “cancellation policy” or “payment methods”\n\nUse the quick prompts below or type your question."
+},
+{
+  "_id": {
+    "$oid": "69d204d94071d9673bae672f"
+  },
+  "user": "What is your cancellation policy?",
+  "bot": "Cancellation policy:\n• Cancellations follow the terms printed on your booking confirmation.\n• Refunds are usually slab-based: charges increase closer to the departure date.\n• Some promotional fares may be non-refundable — check your invoice.\n• For your exact case, call 1800 313 5555 or email travel@world.com."
+},
+{
+  "_id": {
+    "$oid": "69d204fa4071d9673bae6730"
+  },
+  "user": "What payment methods do you accept?",
+  "bot": "Payment methods:\n• Debit and credit cards (Visa, Mastercard, RuPay)\n• UPI and net banking on supported gateways\n• EMI may be available on select banks for eligible packages\n• You receive a confirmation email after successful payment\nIf a payment fails, retry or call 1800 313 5555 with the transaction reference."
+},
+{
+  "_id": {
+    "$oid": "69d20d524071d9673bae6731"
+  },
+  "user": "track my booking",
+  "bot": "I can help with:\n• Travel suggestions — e.g. “Suggest Goa trip under ₹10,000”\n• Booking help — e.g. “Book Manali package for 2 people”\n• FAQs — “cancellation policy” or “payment methods”\n\nUse the quick prompts below or type your question."
+},
+{
+  "_id": {
+    "$oid": "69d21d53de26940fc0c7d9c5"
+  },
+  "user": "suggest trip for 2 people",
+  "bot": "No listed packages under ₹2. Try a higher budget or ask for a region (e.g. Goa under ₹35000). Call 1800 313 5555 for custom quotes."
+},
+{
+  "_id": {
+    "$oid": "69d21d60de26940fc0c7d9c6"
+  },
+  "user": "Book Manali package for 2 people",
+  "bot": "Booking help for Shimla Manali (2 guests):\n\n1. Log in or register (top-right).\n2. Open tour-detail.html?tour=shimla-manali\n3. Use “Book this tour”: set guests to 2, pick travel date, submit.\n4. Our team confirms by phone or email.\n\nFrom ₹39,000 per person. Toll-free: 1800 313 5555."
+},
+{
+  "_id": {
+    "$oid": "69d3750ad77c7958af0c2edb"
+  },
+  "user": "family packages",
+  "bot": "Family tour packages you can consider:\n• Munnar Cochin (4 days) - ₹25,000 - tour-detail.html?tour=munnar-cochin\n• Jaipur Udaipur (5 days) - ₹29,000 - tour-detail.html?tour=jaipur-udaipur\n• Goa Beaches & Heritage (5 days) - ₹35,000 - tour-detail.html?tour=goa-beaches\n• Shimla Manali (6 days) - ₹39,000 - tour-detail.html?tour=shimla-manali\n• Highlights of Kerala (6 days) - ₹39,000 - tour-detail.html?tour=highlights-of-kerala\n• Highlights of Rajasthan (6 days) - ₹39,000 - tour-detail.html?tour=highlights-of-rajasthan",
+  "createdAt": {
+    "$date": "2026-04-06T08:55:38.985Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d37539d77c7958af0c2edc"
+  },
+  "user": "budget friendly packages",
+  "bot": "I can help with:\n• Family tour packages\n• Budget-friendly tour packages\n• Popular tourist destinations\n• Booking help and FAQs\n\nTry one of the quick question buttons.",
+  "createdAt": {
+    "$date": "2026-04-06T08:56:25.303Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d37554d77c7958af0c2edd"
+  },
+  "user": "Budget-friendly tour packages",
+  "bot": "Budget-friendly tour packages (lowest starting prices):\n• Munnar Cochin - ₹25,000 - tour-detail.html?tour=munnar-cochin\n• Jaipur Udaipur - ₹29,000 - tour-detail.html?tour=jaipur-udaipur\n• Dwarka Somnath - ₹29,000 - tour-detail.html?tour=dwarka-somnath\n• Goa Beaches & Heritage - ₹35,000 - tour-detail.html?tour=goa-beaches\n• Shimla Manali - ₹39,000 - tour-detail.html?tour=shimla-manali\n• Highlights of Kerala - ₹39,000 - tour-detail.html?tour=highlights-of-kerala\n• Highlights of Rajasthan - ₹39,000 - tour-detail.html?tour=highlights-of-rajasthan\n• Highlights of Gujarat - ₹39,000 - tour-detail.html?tour=highlights-of-gujarat",
+  "createdAt": {
+    "$date": "2026-04-06T08:56:52.089Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d37561d77c7958af0c2ede"
+  },
+  "user": "Budget-friendly tour packages",
+  "bot": "Budget-friendly tour packages (lowest starting prices):\n• Munnar Cochin - ₹25,000 - tour-detail.html?tour=munnar-cochin\n• Jaipur Udaipur - ₹29,000 - tour-detail.html?tour=jaipur-udaipur\n• Dwarka Somnath - ₹29,000 - tour-detail.html?tour=dwarka-somnath\n• Goa Beaches & Heritage - ₹35,000 - tour-detail.html?tour=goa-beaches\n• Shimla Manali - ₹39,000 - tour-detail.html?tour=shimla-manali\n• Highlights of Kerala - ₹39,000 - tour-detail.html?tour=highlights-of-kerala\n• Highlights of Rajasthan - ₹39,000 - tour-detail.html?tour=highlights-of-rajasthan\n• Highlights of Gujarat - ₹39,000 - tour-detail.html?tour=highlights-of-gujarat",
+  "createdAt": {
+    "$date": "2026-04-06T08:57:05.127Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d37563d77c7958af0c2edf"
+  },
+  "user": "Book Manali package for 2 people",
+  "bot": "I can help with:\n• Family tour packages\n• Budget-friendly tour packages\n• Popular tourist destinations\n• Booking help and FAQs\n\nTry one of the quick question buttons.",
+  "createdAt": {
+    "$date": "2026-04-06T08:57:07.037Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d37567d77c7958af0c2ee0"
+  },
+  "user": "What payment methods do you accept?",
+  "bot": "Payment methods:\n• UPI\n• Debit/Credit Cards\n• Net Banking\n• Supported EMI options (where available)",
+  "createdAt": {
+    "$date": "2026-04-06T08:57:11.285Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d3756bd77c7958af0c2ee1"
+  },
+  "user": "What is your cancellation policy?",
+  "bot": "Cancellation policy:\n• Cancellation charges depend on how close the cancellation is to departure.\n• Non-refundable/promotional components may not be refundable.\n• For exact charges on your booking, contact support at 1800 313 5555.",
+  "createdAt": {
+    "$date": "2026-04-06T08:57:15.107Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d3756ed77c7958af0c2ee2"
+  },
+  "user": "Family tour packages",
+  "bot": "Family tour packages you can consider:\n• Munnar Cochin (4 days) - ₹25,000 - tour-detail.html?tour=munnar-cochin\n• Jaipur Udaipur (5 days) - ₹29,000 - tour-detail.html?tour=jaipur-udaipur\n• Goa Beaches & Heritage (5 days) - ₹35,000 - tour-detail.html?tour=goa-beaches\n• Shimla Manali (6 days) - ₹39,000 - tour-detail.html?tour=shimla-manali\n• Highlights of Kerala (6 days) - ₹39,000 - tour-detail.html?tour=highlights-of-kerala\n• Highlights of Rajasthan (6 days) - ₹39,000 - tour-detail.html?tour=highlights-of-rajasthan",
+  "createdAt": {
+    "$date": "2026-04-06T08:57:18.261Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d3756fd77c7958af0c2ee3"
+  },
+  "user": "Popular tourist destinations",
+  "bot": "Popular tourist destinations from our current tour catalog:\n• Rajasthan (3 packages)\n• Kerala (2 packages)\n• Sikkim & Darjeeling (2 packages)\n• Andaman & Nicobar (2 packages)\n• Gujarat (2 packages)\n• Himachal Pradesh (1 packages)\nYou can open destinations.html or ask for packages in any destination.",
+  "createdAt": {
+    "$date": "2026-04-06T08:57:19.944Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d37574d77c7958af0c2ee4"
+  },
+  "user": "Best honeymoon packages",
+  "bot": "I can help with:\n• Family tour packages\n• Budget-friendly tour packages\n• Popular tourist destinations\n• Booking help and FAQs\n\nTry one of the quick question buttons.",
+  "createdAt": {
+    "$date": "2026-04-06T08:57:24.808Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d3766fd77c7958af0c2ee5"
+  },
+  "user": "how to login",
+  "bot": "To login:\n1) Click Login in the top-right.\n2) Enter your registered email/mobile and password.\n3) After login, your profile name appears with Logout option.",
+  "createdAt": {
+    "$date": "2026-04-06T09:01:35.858Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d37681d77c7958af0c2ee6"
+  },
+  "user": "how to register",
+  "bot": "I can help with:\n• Family tour packages\n• Budget-friendly tour packages\n• Popular tourist destinations\n• Booking help and FAQs\n\nTry one of the quick question buttons.",
+  "createdAt": {
+    "$date": "2026-04-06T09:01:53.152Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d3768bd77c7958af0c2ee7"
+  },
+  "user": "register",
+  "bot": "I can help with:\n• Family tour packages\n• Budget-friendly tour packages\n• Popular tourist destinations\n• Booking help and FAQs\n\nTry one of the quick question buttons.",
+  "createdAt": {
+    "$date": "2026-04-06T09:02:03.445Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d3768fd77c7958af0c2ee8"
+  },
+  "user": "What payment methods do you accept?",
+  "bot": "Payment methods:\n• UPI\n• Debit/Credit Cards\n• Net Banking\n• Supported EMI options (where available)",
+  "createdAt": {
+    "$date": "2026-04-06T09:02:07.639Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d376a0d77c7958af0c2ee9"
+  },
+  "user": "50000",
+  "bot": "I can help with:\n• Family tour packages\n• Budget-friendly tour packages\n• Popular tourist destinations\n• Booking help and FAQs\n\nTry one of the quick question buttons.",
+  "createdAt": {
+    "$date": "2026-04-06T09:02:24.397Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d376a3d77c7958af0c2eea"
+  },
+  "user": "Suggest Goa trip under ₹10,000",
+  "bot": "I can help with:\n• Family tour packages\n• Budget-friendly tour packages\n• Popular tourist destinations\n• Booking help and FAQs\n\nTry one of the quick question buttons.",
+  "createdAt": {
+    "$date": "2026-04-06T09:02:27.182Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d376a5d77c7958af0c2eeb"
+  },
+  "user": "Suggest Goa trip under ₹10,000",
+  "bot": "I can help with:\n• Family tour packages\n• Budget-friendly tour packages\n• Popular tourist destinations\n• Booking help and FAQs\n\nTry one of the quick question buttons.",
+  "createdAt": {
+    "$date": "2026-04-06T09:02:29.920Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d377c1592b8a7f5195ccdf"
+  },
+  "user": "how to register",
+  "bot": "To register:\n1) Click Register in the top-right.\n2) Fill in your details (name, email, mobile, password).\n3) Verify your email and mobile number.",
+  "createdAt": {
+    "$date": "2026-04-06T09:07:13.779Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d3b9f741cf19536d0fd9f3"
+  },
+  "user": "how to login",
+  "bot": "To login:\n1) Click Login in the top-right.\n2) Enter your registered email/mobile and password.\n3) After login, your profile name appears with Logout option.",
+  "createdAt": {
+    "$date": "2026-04-06T13:49:43.374Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d3c5c041cf19536d0fd9f4"
+  },
+  "user": "What payment methods do you accept?",
+  "bot": "Payment methods:\n• UPI\n• Debit/Credit Cards\n• Net Banking\n• Supported EMI options (where available)",
+  "createdAt": {
+    "$date": "2026-04-06T14:40:00.559Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d3c5c741cf19536d0fd9f5"
+  },
+  "user": "Book Manali package for 2 people",
+  "bot": "I can help with:\n• Family tour packages\n• Budget-friendly tour packages\n• Popular tourist destinations\n• Booking help and FAQs\n\nTry one of the quick question buttons.",
+  "createdAt": {
+    "$date": "2026-04-06T14:40:07.772Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d3c5f341cf19536d0fd9f6"
+  },
+  "user": "Popular tourist destinations",
+  "bot": "Popular tourist destinations from our current tour catalog:\n• Rajasthan (3 packages)\n• Kerala (2 packages)\n• Sikkim & Darjeeling (2 packages)\n• Andaman & Nicobar (2 packages)\n• Gujarat (2 packages)\n• Himachal Pradesh (1 packages)\nYou can open destinations.html or ask for packages in any destination.",
+  "createdAt": {
+    "$date": "2026-04-06T14:40:51.486Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d3c5f741cf19536d0fd9f7"
+  },
+  "user": "Budget-friendly tour packages",
+  "bot": "Budget-friendly tour packages (lowest starting prices):\n• Munnar Cochin - ₹25,000 - tour-detail.html?tour=munnar-cochin\n• Jaipur Udaipur - ₹29,000 - tour-detail.html?tour=jaipur-udaipur\n• Dwarka Somnath - ₹29,000 - tour-detail.html?tour=dwarka-somnath\n• Goa Beaches & Heritage - ₹35,000 - tour-detail.html?tour=goa-beaches\n• Shimla Manali - ₹39,000 - tour-detail.html?tour=shimla-manali\n• Highlights of Kerala - ₹39,000 - tour-detail.html?tour=highlights-of-kerala\n• Highlights of Rajasthan - ₹39,000 - tour-detail.html?tour=highlights-of-rajasthan\n• Highlights of Gujarat - ₹39,000 - tour-detail.html?tour=highlights-of-gujarat",
+  "createdAt": {
+    "$date": "2026-04-06T14:40:55.458Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d3c5fb41cf19536d0fd9f8"
+  },
+  "user": "Best honeymoon packages",
+  "bot": "I can help with:\n• Family tour packages\n• Budget-friendly tour packages\n• Popular tourist destinations\n• Booking help and FAQs\n\nTry one of the quick question buttons.",
+  "createdAt": {
+    "$date": "2026-04-06T14:40:59.790Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d3c5fe41cf19536d0fd9f9"
+  },
+  "user": "Family tour packages",
+  "bot": "Family tour packages you can consider:\n• Munnar Cochin (4 days) - ₹25,000 - tour-detail.html?tour=munnar-cochin\n• Jaipur Udaipur (5 days) - ₹29,000 - tour-detail.html?tour=jaipur-udaipur\n• Goa Beaches & Heritage (5 days) - ₹35,000 - tour-detail.html?tour=goa-beaches\n• Shimla Manali (6 days) - ₹39,000 - tour-detail.html?tour=shimla-manali\n• Highlights of Kerala (6 days) - ₹39,000 - tour-detail.html?tour=highlights-of-kerala\n• Highlights of Rajasthan (6 days) - ₹39,000 - tour-detail.html?tour=highlights-of-rajasthan",
+  "createdAt": {
+    "$date": "2026-04-06T14:41:02.323Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d3c60541cf19536d0fd9fa"
+  },
+  "user": "What is your cancellation policy?",
+  "bot": "Cancellation policy:\n• Cancellation charges depend on how close the cancellation is to departure.\n• Non-refundable/promotional components may not be refundable.\n• For exact charges on your booking, contact support at 1800 313 5555.",
+  "createdAt": {
+    "$date": "2026-04-06T14:41:09.128Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d3c61141cf19536d0fd9fb"
+  },
+  "user": "how to register",
+  "bot": "To register:\n1) Click Register in the top-right.\n2) Fill in your details (name, email, mobile, password).\n3) Verify your email and mobile number.",
+  "createdAt": {
+    "$date": "2026-04-06T14:41:21.271Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d49715d3722f100f5a7da9"
+  },
+  "user": "how to register",
+  "bot": "To register:\n1) Click Register in the top-right.\n2) Fill in your details (name, email, mobile, password).\n3) Verify your email and mobile number.",
+  "createdAt": {
+    "$date": "2026-04-07T05:33:09.896Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d4976dd3722f100f5a7daa"
+  },
+  "user": "hi",
+  "bot": "I can help with:\n• Family tour packages\n• Budget-friendly tour packages\n• Popular tourist destinations\n• Booking help and FAQs\n\nTry one of the quick question buttons.",
+  "createdAt": {
+    "$date": "2026-04-07T05:34:37.212Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d49778d3722f100f5a7dab"
+  },
+  "user": "hello",
+  "bot": "I can help with:\n• Family tour packages\n• Budget-friendly tour packages\n• Popular tourist destinations\n• Booking help and FAQs\n\nTry one of the quick question buttons.",
+  "createdAt": {
+    "$date": "2026-04-07T05:34:48.575Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d497a3d3722f100f5a7dac"
+  },
+  "user": "Budget-friendly tour packages",
+  "bot": "Budget-friendly tour packages (lowest starting prices):\n• Munnar Cochin - ₹25,000 - tour-detail.html?tour=munnar-cochin\n• Jaipur Udaipur - ₹29,000 - tour-detail.html?tour=jaipur-udaipur\n• Dwarka Somnath - ₹29,000 - tour-detail.html?tour=dwarka-somnath\n• Goa Beaches & Heritage - ₹35,000 - tour-detail.html?tour=goa-beaches\n• Shimla Manali - ₹39,000 - tour-detail.html?tour=shimla-manali\n• Highlights of Kerala - ₹39,000 - tour-detail.html?tour=highlights-of-kerala\n• Highlights of Rajasthan - ₹39,000 - tour-detail.html?tour=highlights-of-rajasthan\n• Highlights of Gujarat - ₹39,000 - tour-detail.html?tour=highlights-of-gujarat",
+  "createdAt": {
+    "$date": "2026-04-07T05:35:31.948Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d497e0d3722f100f5a7dad"
+  },
+  "user": "cancellation",
+  "bot": "I can help with:\n• Family tour packages\n• Budget-friendly tour packages\n• Popular tourist destinations\n• Booking help and FAQs\n\nTry one of the quick question buttons.",
+  "createdAt": {
+    "$date": "2026-04-07T05:36:32.867Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d497f4d3722f100f5a7dae"
+  },
+  "user": "cancellation policy",
+  "bot": "Cancellation policy:\n• Cancellation charges depend on how close the cancellation is to departure.\n• Non-refundable/promotional components may not be refundable.\n• For exact charges on your booking, contact support at 1800 313 5555.",
+  "createdAt": {
+    "$date": "2026-04-07T05:36:52.345Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d49836d3722f100f5a7daf"
+  },
+  "user": "What payment methods do you accept?",
+  "bot": "Payment methods:\n• UPI\n• Debit/Credit Cards\n• Net Banking\n• Supported EMI options (where available)",
+  "createdAt": {
+    "$date": "2026-04-07T05:37:58.429Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d4b842cc3ed9d2f5352d3d"
+  },
+  "user": "hi",
+  "bot": "I can help with:\n• Family tour packages\n• Budget-friendly tour packages\n• Popular tourist destinations\n• Booking help and FAQs\n\nTry one of the quick question buttons.",
+  "createdAt": {
+    "$date": "2026-04-07T07:54:42.888Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d4b847cc3ed9d2f5352d3e"
+  },
+  "user": "hey",
+  "bot": "I can help with:\n• Family tour packages\n• Budget-friendly tour packages\n• Popular tourist destinations\n• Booking help and FAQs\n\nTry one of the quick question buttons.",
+  "createdAt": {
+    "$date": "2026-04-07T07:54:47.839Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d4b84ccc3ed9d2f5352d3f"
+  },
+  "user": "hey",
+  "bot": "I can help with:\n• Family tour packages\n• Budget-friendly tour packages\n• Popular tourist destinations\n• Booking help and FAQs\n\nTry one of the quick question buttons.",
+  "createdAt": {
+    "$date": "2026-04-07T07:54:52.710Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d4b850cc3ed9d2f5352d40"
+  },
+  "user": "What payment methods do you accept?",
+  "bot": "Payment methods:\n• UPI\n• Debit/Credit Cards\n• Net Banking\n• Supported EMI options (where available)",
+  "createdAt": {
+    "$date": "2026-04-07T07:54:56.124Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d5fa46a427770bbe6c472b"
+  },
+  "user": "how to login",
+  "bot": "To login:\n1) Click Login in the top-right.\n2) Enter your registered email/mobile and password.\n3) After login, your profile name appears with Logout option.",
+  "createdAt": {
+    "$date": "2026-04-08T06:48:38.995Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d5fa6aa427770bbe6c472c"
+  },
+  "user": "hey",
+  "bot": "I can help with:\n• Family tour packages\n• Budget-friendly tour packages\n• Popular tourist destinations\n• Booking help and FAQs\n\nTry one of the quick question buttons.",
+  "createdAt": {
+    "$date": "2026-04-08T06:49:14.058Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d5facb8f4b8ecc6f973e9e"
+  },
+  "user": "hi",
+  "bot": "To login:\n1) Click Login in the top-right.\n2) Enter your registered email/mobile and password.\n3) After login, your profile name appears with Logout option.",
+  "createdAt": {
+    "$date": "2026-04-08T06:50:51.031Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d5fb0246bf9f58b941a771"
+  },
+  "user": "hi",
+  "bot": "Hi there! 👋 I'm your Tours & Travels assistant. I can help you find tour packages, answer FAQs, and assist with bookings. Try asking about family tour packages, budget-friendly options, or popular destinations!",
+  "createdAt": {
+    "$date": "2026-04-08T06:51:46.305Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d5fb0b46bf9f58b941a772"
+  },
+  "user": "What payment methods do you accept?",
+  "bot": "Payment methods:\n• UPI\n• Debit/Credit Cards\n• Net Banking\n• Supported EMI options (where available)",
+  "createdAt": {
+    "$date": "2026-04-08T06:51:55.219Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d5fb0c46bf9f58b941a773"
+  },
+  "user": "Book Manali package for 2 people",
+  "bot": "I can help with:\n• Family tour packages\n• Budget-friendly tour packages\n• Popular tourist destinations\n• Booking help and FAQs\n\nTry one of the quick question buttons.",
+  "createdAt": {
+    "$date": "2026-04-08T06:51:56.410Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d5fb81fe45ec4b3d5457aa"
+  },
+  "user": "hello",
+  "bot": "Hi there! 👋 I'm your Tours & Travels assistant. I can help you find tour packages, answer FAQs, and assist with bookings. Try asking about family tour packages, budget-friendly options, or popular destinations!",
+  "createdAt": {
+    "$date": "2026-04-08T06:53:53.658Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d5fbaa32430017ec3f5a25"
+  },
+  "user": "hi",
+  "bot": "Hi there! 👋 I'm your Tours & Travels assistant.\n I can help you find tour packages, answer FAQs, and assist with bookings. Try asking about family tour packages, budget-friendly options, or popular destinations!",
+  "createdAt": {
+    "$date": "2026-04-08T06:54:34.942Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d5fde232430017ec3f5a26"
+  },
+  "user": "hi",
+  "bot": "Hi there! 👋 I'm your Tours & Travels assistant.\n I can help you find tour packages, answer FAQs, and assist with bookings. Try asking about family tour packages, budget-friendly options, or popular destinations!",
+  "createdAt": {
+    "$date": "2026-04-08T07:04:02.992Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d5fdf332430017ec3f5a27"
+  },
+  "user": "hello",
+  "bot": "Hi there! 👋 I'm your Tours & Travels assistant.\n I can help you find tour packages, answer FAQs, and assist with bookings. Try asking about family tour packages, budget-friendly options, or popular destinations!",
+  "createdAt": {
+    "$date": "2026-04-08T07:04:19.778Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d5ff04bb86f9b0b0f9d5aa"
+  },
+  "user": "cancel",
+  "bot": "I can help with:\n1. Family tour packages\n2. Budget-friendly tour packages\n3. Popular tourist destinations\n4. Booking help and FAQs\n\nTry one of the quick question buttons.",
+  "createdAt": {
+    "$date": "2026-04-08T07:08:52.796Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d600539d515d285063fd89"
+  },
+  "user": "yy",
+  "bot": "Please ask a specific question as we suggest above or  You can call to Customer care \n",
+  "createdAt": {
+    "$date": "2026-04-08T07:14:27.459Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d600769d515d285063fd8a"
+  },
+  "user": "hi",
+  "bot": "Hi there! 👋 I'm your Tours & Travels assistant.\n I can help you find tour packages, answer FAQs, and assist with bookings. Try asking about family tour packages, budget-friendly options, or popular destinations!",
+  "createdAt": {
+    "$date": "2026-04-08T07:15:02.267Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d60210af46654a24bf1093"
+  },
+  "user": "how can i book a tour",
+  "bot": "Please ask a specific question as we suggest above or  You can call to Customer care \n",
+  "createdAt": {
+    "$date": "2026-04-08T07:21:52.088Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d6021caf46654a24bf1094"
+  },
+  "user": "how to book tour",
+  "bot": "Please ask a specific question as we suggest above or  You can call to Customer care \n",
+  "createdAt": {
+    "$date": "2026-04-08T07:22:04.476Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d60235af46654a24bf1095"
+  },
+  "user": "how to book a tour?",
+  "bot": "Please ask a specific question as we suggest above or  You can call to Customer care \n",
+  "createdAt": {
+    "$date": "2026-04-08T07:22:29.170Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d6026e466669e992bcfd5d"
+  },
+  "user": "How to book a tour",
+  "bot": "Please ask a specific question as we suggest above or  You can call to Customer care \n",
+  "createdAt": {
+    "$date": "2026-04-08T07:23:26.516Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d602917734d311f7ced15c"
+  },
+  "user": "how to book a tour",
+  "bot": "You can call us on 1800 313 5555, email travel@world.com, or visit our office.\n Choose your preferred India tour, select departure city and date, and complete the booking online or with our team.",
+  "createdAt": {
+    "$date": "2026-04-08T07:24:01.855Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d6056b7734d311f7ced15d"
+  },
+  "user": "hi",
+  "bot": "Hi there! 👋 I'm your Tours & Travels assistant.\n I can help you find tour packages, answer FAQs, and assist with bookings. Try asking about family tour packages, budget-friendly options, or popular destinations!",
+  "createdAt": {
+    "$date": "2026-04-08T07:36:11.983Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d60589e21178a4cede7e6b"
+  },
+  "user": "hi",
+  "bot": "Hi there! 👋 I'm your Tours & Travels assistant.\n",
+  "createdAt": {
+    "$date": "2026-04-08T07:36:41.676Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d605dedad9243f7da1f7a4"
+  },
+  "user": "hello",
+  "bot": "Hi there! 👋 I'm your Tours & Travels assistant.\n I can help you find tour packages, answer FAQs, and assist with bookings.",
+  "createdAt": {
+    "$date": "2026-04-08T07:38:06.828Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d605f6dad9243f7da1f7a5"
+  },
+  "user": "how to login",
+  "bot": "To login:\n1) Click Login in the top-right.\n2) Enter your registered email/mobile and password.\n3) After login, your profile name appears with Logout option.",
+  "createdAt": {
+    "$date": "2026-04-08T07:38:30.654Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d60606dad9243f7da1f7a6"
+  },
+  "user": "family tour packages",
+  "bot": "Family tour packages you can consider:\n• Munnar Cochin (4 days) - ₹25,000 - tour-detail.html?tour=munnar-cochin\n• Jaipur Udaipur (5 days) - ₹29,000 - tour-detail.html?tour=jaipur-udaipur\n• Goa Beaches & Heritage (5 days) - ₹35,000 - tour-detail.html?tour=goa-beaches\n• Shimla Manali (6 days) - ₹39,000 - tour-detail.html?tour=shimla-manali\n• Highlights of Kerala (6 days) - ₹39,000 - tour-detail.html?tour=highlights-of-kerala\n• Highlights of Rajasthan (6 days) - ₹39,000 - tour-detail.html?tour=highlights-of-rajasthan",
+  "createdAt": {
+    "$date": "2026-04-08T07:38:46.927Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d6061fdad9243f7da1f7a7"
+  },
+  "user": "budget-friendly tour packages",
+  "bot": "Budget-friendly tour packages (lowest starting prices):\n• Munnar Cochin - ₹25,000 - tour-detail.html?tour=munnar-cochin\n• Jaipur Udaipur - ₹29,000 - tour-detail.html?tour=jaipur-udaipur\n• Dwarka Somnath - ₹29,000 - tour-detail.html?tour=dwarka-somnath\n• Goa Beaches & Heritage - ₹35,000 - tour-detail.html?tour=goa-beaches\n• Shimla Manali - ₹39,000 - tour-detail.html?tour=shimla-manali\n• Highlights of Kerala - ₹39,000 - tour-detail.html?tour=highlights-of-kerala\n• Highlights of Rajasthan - ₹39,000 - tour-detail.html?tour=highlights-of-rajasthan\n• Highlights of Gujarat - ₹39,000 - tour-detail.html?tour=highlights-of-gujarat",
+  "createdAt": {
+    "$date": "2026-04-08T07:39:11.762Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d6062ddad9243f7da1f7a8"
+  },
+  "user": "popular tourist destinations",
+  "bot": "Popular tourist destinations from our current tour catalog:\n• Rajasthan (3 packages)\n• Kerala (2 packages)\n• Sikkim & Darjeeling (2 packages)\n• Andaman & Nicobar (2 packages)\n• Gujarat (2 packages)\n• Himachal Pradesh (1 packages)\nYou can open destinations.html or ask for packages in any destination.",
+  "createdAt": {
+    "$date": "2026-04-08T07:39:25.769Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d6063cdad9243f7da1f7a9"
+  },
+  "user": "booking help and FAQs",
+  "bot": "Please ask a specific question as we suggest above or  You can call to Customer care \n",
+  "createdAt": {
+    "$date": "2026-04-08T07:39:40.158Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d60645dad9243f7da1f7aa"
+  },
+  "user": "Booking help and FAQs",
+  "bot": "Please ask a specific question as we suggest above or  You can call to Customer care \n",
+  "createdAt": {
+    "$date": "2026-04-08T07:39:49.076Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d60714dad9243f7da1f7ab"
+  },
+  "user": "cancellation policy",
+  "bot": "Cancellation policy:\n• Cancellation charges depend on how close the cancellation is to departure.\n• Non-refundable/promotional components may not be refundable.\n• For exact charges on your booking, contact support at 1800 313 5555.",
+  "createdAt": {
+    "$date": "2026-04-08T07:43:16.933Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d6074fe92c02f45b13db64"
+  },
+  "user": "track",
+  "bot": "Please ask a specific question as we suggest above or  You can call to Customer care no.1800 313 5555 \n",
+  "createdAt": {
+    "$date": "2026-04-08T07:44:15.007Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d6080a5b498673139cfcdc"
+  },
+  "user": "Family tour packages",
+  "bot": "Family tour packages you can consider:\n• Munnar Cochin (4 days) - ₹25,000 - tour-detail.html?tour=munnar-cochin\n• Jaipur Udaipur (5 days) - ₹29,000 - tour-detail.html?tour=jaipur-udaipur\n• Goa Beaches & Heritage (5 days) - ₹35,000 - tour-detail.html?tour=goa-beaches\n• Shimla Manali (6 days) - ₹39,000 - tour-detail.html?tour=shimla-manali\n• Highlights of Kerala (6 days) - ₹39,000 - tour-detail.html?tour=highlights-of-kerala\n• Highlights of Rajasthan (6 days) - ₹39,000 - tour-detail.html?tour=highlights-of-rajasthan",
+  "createdAt": {
+    "$date": "2026-04-08T07:47:22.276Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d608165b498673139cfcdd"
+  },
+  "user": "How to book a tour",
+  "bot": "You can call us on 1800 313 5555, email travel@world.com, or visit our office.\n Choose your preferred India tour, select departure city and date, and complete the booking online or with our team.",
+  "createdAt": {
+    "$date": "2026-04-08T07:47:34.485Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d608de5b498673139cfcde"
+  },
+  "user": "HI",
+  "bot": "Hi there! 👋 I'm your Tours & Travels assistant.\n I can help you find tour packages, answer FAQs, and assist with bookings.",
+  "createdAt": {
+    "$date": "2026-04-08T07:50:54.999Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d8aa76508f332d8c649e86"
+  },
+  "user": "Budget-friendly tour packages",
+  "bot": "Budget-friendly tour packages (lowest starting prices):\n• Munnar Cochin - ₹25,000 - tour-detail.html?tour=munnar-cochin\n• Jaipur Udaipur - ₹29,000 - tour-detail.html?tour=jaipur-udaipur\n• Dwarka Somnath - ₹29,000 - tour-detail.html?tour=dwarka-somnath\n• Goa Beaches & Heritage - ₹35,000 - tour-detail.html?tour=goa-beaches\n• Shimla Manali - ₹39,000 - tour-detail.html?tour=shimla-manali\n• Highlights of Kerala - ₹39,000 - tour-detail.html?tour=highlights-of-kerala\n• Highlights of Rajasthan - ₹39,000 - tour-detail.html?tour=highlights-of-rajasthan\n• Highlights of Gujarat - ₹39,000 - tour-detail.html?tour=highlights-of-gujarat",
+  "createdAt": {
+    "$date": "2026-04-10T07:44:54.227Z"
+  }
+}]

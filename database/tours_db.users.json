@@ -1,0 +1,36 @@
+[{
+  "_id": {
+    "$oid": "69d371b6e56ffcc8bf41d65e"
+  },
+  "username": "Prathamesh Ranaware",
+  "email": "ranawarep05@gmail.com",
+  "mobile": "7276037551",
+  "password": "Ranaware@05",
+  "createdAt": {
+    "$date": "2026-04-06T08:41:26.088Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d5f9a0a427770bbe6c4729"
+  },
+  "username": "Aditya Indalkar",
+  "email": "adityaindalkar70@gmail.com",
+  "mobile": "7410012771",
+  "password": "Aditya@123",
+  "createdAt": {
+    "$date": "2026-04-08T06:45:52.891Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d8a985508f332d8c649e84"
+  },
+  "username": "Sujit Ajit Pawar",
+  "email": "sujitpawar07102004@gmail.com",
+  "mobile": "9923579852",
+  "password": "Sujit@123",
+  "createdAt": {
+    "$date": "2026-04-10T07:40:53.573Z"
+  }
+}]

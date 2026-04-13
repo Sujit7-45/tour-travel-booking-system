@@ -1,0 +1,37 @@
+[{
+  "_id": {
+    "$oid": "69d21185649f0f6fda7ed6a0"
+  },
+  "userEmail": "abc@gmail.com",
+  "registeredUsername": "abc",
+  "contactName": "abc",
+  "mobile": "+919923579852",
+  "status": "new",
+  "createdAt": {
+    "$date": "2026-04-05T07:38:45.774Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d36f4eee4ded2f94200c5b"
+  },
+  "name": "sai pawar",
+  "email": "saip@gmail.com",
+  "mobile": "7756850557",
+  "username": "sai pawar",
+  "createdAt": {
+    "$date": "2026-04-06T08:31:10.371Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69d3729ee56ffcc8bf41d660"
+  },
+  "name": "Prathamesh Ranaware",
+  "email": "ranawarep05@gmail.com",
+  "mobile": "7276037551",
+  "username": "Prathamesh Ranaware",
+  "createdAt": {
+    "$date": "2026-04-06T08:45:18.114Z"
+  }
+}]
